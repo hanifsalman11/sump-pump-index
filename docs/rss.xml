@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/sump-pump-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Zoeller Sump Pump Basin GPH Head-Loss, TDH & Battery Backup Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-basin-gph-head-loss-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-basin-gph-head-loss-calculator.html</guid>
+      <description>Calculate exact discharge flow (2,150 GPH @ 10ft / 1,860 GPH @ 14.5ft TDH), check valve friction loss, and 12V 100Ah battery backup runtime (32.5 hrs) for Zoeller Sump Pump Basin.</description>
+    </item>
+    <item>
       <title>Zoeller Sump Pump Alarm GPH Head-Loss, TDH & Battery Backup Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-alarm-gph-head-loss-calculator.html</link>
       <guid>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-alarm-gph-head-loss-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-m53-gph-head-loss-calculator.html</link>
       <guid>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-m53-gph-head-loss-calculator.html</guid>
       <description>Calculate exact discharge flow (2,150 GPH @ 10ft / 1,860 GPH @ 14.5ft TDH), check valve friction loss, and 12V 100Ah battery backup runtime (32.5 hrs) for Zoeller Sump Pump M53.</description>
-    </item>
-    <item>
-      <title>Zoeller Sump Pump Warranty GPH Head-Loss, TDH & Battery Backup Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-warranty-gph-head-loss-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-warranty-gph-head-loss-calculator.html</guid>
-      <description>Calculate exact discharge flow (2,150 GPH @ 10ft / 1,860 GPH @ 14.5ft TDH), check valve friction loss, and 12V 100Ah battery backup runtime (32.5 hrs) for Zoeller Sump Pump Warranty.</description>
     </item>
   </channel>
 </rss>

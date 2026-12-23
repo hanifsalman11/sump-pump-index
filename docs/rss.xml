@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/sump-pump-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Zoeller Sump Pump M53-D GPH Head-Loss, TDH & Battery Backup Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-m53-d-gph-head-loss-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-m53-d-gph-head-loss-calculator.html</guid>
+      <description>Calculate exact discharge flow (2,150 GPH @ 10ft / 1,860 GPH @ 14.5ft TDH), check valve friction loss, and 12V 100Ah battery backup runtime (32.5 hrs) for Zoeller Sump Pump M53-D.</description>
+    </item>
+    <item>
       <title>What  Sump Pump To Get GPH Head-Loss, TDH & Battery Backup Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/sump-pump-index/what-sump-pump-to-get-gph-head-loss-calculator.html</link>
       <guid>https://hanifsalman11.github.io/sump-pump-index/what-sump-pump-to-get-gph-head-loss-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-check-valve-gph-head-loss-calculator.html</link>
       <guid>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-check-valve-gph-head-loss-calculator.html</guid>
       <description>Calculate exact discharge flow (2,150 GPH @ 10ft / 1,860 GPH @ 14.5ft TDH), check valve friction loss, and 12V 100Ah battery backup runtime (32.5 hrs) for Zoeller Sump Pump Check Valve.</description>
-    </item>
-    <item>
-      <title>Zoeller Sump Pump Float Switch GPH Head-Loss, TDH & Battery Backup Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-float-switch-gph-head-loss-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/sump-pump-index/zoeller-sump-pump-float-switch-gph-head-loss-calculator.html</guid>
-      <description>Calculate exact discharge flow (2,150 GPH @ 10ft / 1,860 GPH @ 14.5ft TDH), check valve friction loss, and 12V 100Ah battery backup runtime (32.5 hrs) for Zoeller Sump Pump Float Switch.</description>
     </item>
   </channel>
 </rss>
